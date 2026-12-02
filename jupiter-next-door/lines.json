@@ -1,0 +1,74 @@
+[
+ {
+  "id": "v01",
+  "text": "Our Moon is slowly breaking up with us. So what if Jupiter moved in, right next door?",
+  "speed": 1.02
+ },
+ {
+  "id": "v02",
+  "text": "Bad news. Jupiter is over three hundred times heavier than Earth. So it wouldn't be our moon. We'd be its moon.",
+  "sub": "Bad news. Jupiter is over 300 times heavier than Earth. So it wouldn't be our moon. We'd be its moon.",
+  "speed": 1.06
+ },
+ {
+  "id": "v03",
+  "text": "Jupiter already has about ninety-five moons. Now it has one more. Us.",
+  "sub": "Jupiter already has about 95 moons. Now it has one more. Us.",
+  "speed": 1.04
+ },
+ {
+  "id": "v04",
+  "text": "And it hogs the whole sky. Forty times wider than our Moon. That's two fists, held at arm's length.",
+  "sub": "And it hogs the whole sky. 40 times wider than our Moon. That's two fists, held at arm's length.",
+  "speed": 1.06
+ },
+ {
+  "id": "v05",
+  "text": "We'd whip around it so fast, a month would last a day and a half.",
+  "speed": 1.06
+ },
+ {
+  "id": "v06",
+  "text": "And every lap, we'd fall into its shadow. A two-hour solar eclipse, every day and a half.",
+  "sub": "And every lap, we'd fall into its shadow. A 2-hour solar eclipse, every day and a half.",
+  "speed": 1.06
+ },
+ {
+  "id": "v07",
+  "text": "Then, the tides. Jupiter would pull on us twenty-five thousand times harder than the Moon. The oceans could pile up kilometres high.",
+  "sub": "Then, the tides. Jupiter would pull on us 25,000 times harder than the Moon. The oceans could pile up kilometres high.",
+  "speed": 1.08
+ },
+ {
+  "id": "v08",
+  "text": "And it squeezes rock too. Its moon Io orbits just a bit further out. Jupiter squeezes it so hard, it's the most volcanic world in the solar system.",
+  "speed": 1.1,
+  "say": "And it squeezes rock too. Its moon, Eye-oh, orbits just a bit further out. Jupiter squeezes it so hard, it's the most volcanic world in the solar system."
+ },
+ {
+  "id": "v09",
+  "text": "Basically, Jupiter would hug us until we erupt.",
+  "speed": 1.02
+ },
+ {
+  "id": "v10",
+  "text": "Eventually, it would lock one side of Earth to face it, forever. Half the planet sees Jupiter all the time. The other half never sees it at all.",
+  "speed": 1.08
+ },
+ {
+  "id": "v11",
+  "text": "And on that side, a full Jupiter would shine thousands of times brighter than a full Moon. Goodbye, stars.",
+  "speed": 1.06
+ },
+ {
+  "id": "v12",
+  "text": "Luckily, the real Jupiter keeps about six hundred million kilometres away. From here, it's just a bright dot.",
+  "sub": "Luckily, the real Jupiter keeps about 600 million kilometres away. From here, it's just a bright dot.",
+  "speed": 1.04
+ },
+ {
+  "id": "v13",
+  "text": "So would you trade our little Moon, for a sky full of Jupiter?",
+  "speed": 1.02
+ }
+]
