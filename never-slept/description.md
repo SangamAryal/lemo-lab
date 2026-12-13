@@ -3,7 +3,7 @@
 **Description:**
 What if you never slept again? Your organs would start filing complaints. 🧠
 
-After 17 hours awake your brain works like you've had a couple of drinks, and by 24 hours it's like being legally drunk. Your brain sneaks microsleeps, its trash piles up (a waste protein linked to Alzheimer's rose about 5% after one sleepless night), your stomach demands about 385 extra calories a day, and your emotional alarm gets 60% more reactive. By day 3 people start seeing things. Randy Gardner made it 11 days in 1964. Lab rats kept awake didn't survive a month.
+After 17 hours awake your brain works like you've had a couple of drinks, and by 24 hours it's like being legally drunk. Your brain sneaks microsleeps, its trash piles up (a waste protein linked to Alzheimer's rose about 5% after one sleepless night), your stomach demands about 385 extra calories a day, and your brain's panic button gets 60% more sensitive, so tiny things feel huge. By day 3 people start seeing things. Randy Gardner made it 11 days in 1964. Lab rats kept awake didn't survive a month.
 
 How many hours did you sleep last night? Tell me in the comments 👇
 

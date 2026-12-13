@@ -29,7 +29,7 @@ const T = {
   naps4: at('v04', 'naps'), micro: at('v04', 'microsleeps'), few: at('v04', 'few'), notice: at('v04', 'notice'),
   trash: at('v05', 'trash'), skip: at('v05', 'skip'), protein: at('v05', 'protein'), five: at('v05', '5'),
   stomach: at('v06', 'stomach'), hunger: at('v06', 'hunger'), full: at('v06', 'full'), k400: at('v06', '400'),
-  day2: at('v07', 'two'), alarm: at('v07', 'alarm'), sixty: at('v07', '60'), toast: at('v07', 'toast'), tragedy: at('v07', 'tragedy'),
+  day2: at('v07', 'two'), alarm: at('v07', 'panic'), sixty: at('v07', '60'), drop: at('v07', 'drop'), toast: at('v07', 'toast'), tragedy: at('v07', 'world'),
   immune: at('v08', 'immune'), sick: at('v08', 'sick'), six: at('v08', 'six'), four: at('v08', 'four'), cold: at('v08', 'cold'),
   day3: at('v09', 'three'), seeing: at('v09', 'seeing'), nearly: at('v09', 'nearly'),
   record: at('v10', 'record'), eleven: at('v10', '11'), count: at('v10', 'count'), stopped: at('v10', 'stopped'), s65: at('v10', '65'), forgot: at('v10', 'forgot'),
@@ -297,20 +297,20 @@ SC[5] = (t) => {
   if (t > T.k400 - .6) { const u = seg(t, T.k400 - .6, T.k400 + .6); [[pizza, -1, 0], [donut, 1, .2], [pizza, 1, .45]].forEach(([fn, sd, d], i) => { const v = clamp((u - d) * 2); if (v > 0 && v < 1) fn(CX + sd * lerp(420, 60, v), lerp(1150, 820, v) - Math.sin(v * Math.PI) * 220, .9 * (1 - v * .5), v * 6); }); }
   kpop(t, T.k400 - .15, CX, 320, () => { card(0, 0, 640, 170); text('+385 calories', 0, 10, 82, P.gold, 1000, null, 0); text('a day', 0, 62, 40, P.white, 900, null, 0); });
 };
-// 6 · day 2: the alarm centre is 60% more reactive — dropped toast is a tragedy
+// 6 · day 2: the brain's panic button (amygdala) is 60% more sensitive — dropped toast feels like the end of the world
 SC[6] = (t) => {
   bedroom(t);
   badge(t, S[6] + .05, 'DAY 2');
   const on = ss(seg(t, T.alarm - .1, T.alarm + .3));
   amy(300, 860, 130, t, on > .5 ? 'scared' : 'worried', { on, look: -1 });
-  const fall = seg(t, T.toast - .5, T.toast);
+  const fall = seg(t, T.drop - .1, T.toast + .2);
   const cry = t > T.toast + .1;
   PP.bust(CX + 180, 1450, .85, t, { ...YOU, mood: cry ? 'cry' : fall > 0 ? 'shock' : 'worried', look: -.5, lookY: fall > 0 ? 1 : 0, bags: .9, shake: t > T.tragedy - .2 ? 1 : 0 });
   if (fall <= 0) toast(CX - 20, 1150 + Math.sin(t * 3) * 6, 1, 0, 0);
   if (fall > 0) toast(lerp(CX - 20, CX - 200, fall), lerp(1150, 1420, eio(fall)), 1, -fall * 3.1, fall > .95 ? 1 : 0);
   if (fall >= 1) { g.fillStyle = P.butter; g.beginPath(); g.ellipse(CX - 200, 1470, 70, 12, 0, 0, TAU); g.fill(); }
-  kpop(t, T.sixty - .15, 330, 420, () => { card(0, 0, 520, 200); text('60%', 0, 30, 120, P.red, 1000, null, 0); text('more reactive', 0, 80, 40, P.white, 900, null, 0); });
-  kpop(t, T.alarm - .1, 300, 1100, () => text('alarm centre', 0, 0, 44, P.white, 1000, P.navy, 10));
+  kpop(t, T.sixty - .15, 330, 420, () => { card(0, 0, 520, 200); text('60%', 0, 30, 120, P.red, 1000, null, 0); text('more sensitive', 0, 80, 40, P.white, 900, null, 0); });
+  kpop(t, T.alarm - .1, 300, 1100, () => text('panic button', 0, 0, 44, P.white, 1000, P.navy, 10));
   kpop(t, T.tragedy - .1, CX + 200, 880, () => bubble(0, 0, 48, 'NOOOO my toast', 1, -1));
 };
 // 7 · your immune cells call in sick: under 6 hours → ~4× more colds
@@ -389,7 +389,7 @@ const SCENE_FOR = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
 // ───────── captions: word-pops, key words in gold (lower middle, above the Shorts UI)
 const KEY = new Set(['never', 'slept', 'complaints', 'organ', 'hour', '17', 'drinks', '24', 'drunk', 'secret', 'naps', 'microsleeps', 'notice', 'trash', 'protein', 'alzheimers', '5', 'stomach', 'hunger', 'up', 'full', 'down', '400',
-  'day', 'alarm', '60', 'toast', 'tragedy', 'immune', 'sick', 'six', 'four', 'cold', 'three', 'seeing', 'record', 'randy', 'gardner', '11', '100', '65', 'forgot', 'lucky', 'rats', 'dead', 'weeks', 'lazy', 'night', 'shift', 'memories', 'hours', 'honest']);
+  'day', 'panic', 'button', '60', 'sensitive', 'huge', 'toast', 'world', 'immune', 'sick', 'six', 'four', 'cold', 'three', 'seeing', 'record', 'randy', 'gardner', '11', '100', '65', 'forgot', 'lucky', 'rats', 'dead', 'weeks', 'lazy', 'night', 'shift', 'memories', 'hours', 'honest']);
 const CAP = [];
 for (const [id, ws] of Object.entries(words)) {
   const toks = []; for (const w of ws) { if (/^[,.%]/.test(w[0]) && toks.length) { const p = toks[toks.length - 1]; p.w += w[0]; p.t1 = w[2]; } else toks.push({ w: w[0], t0: Math.max(0, w[1]), t1: w[2] }); }

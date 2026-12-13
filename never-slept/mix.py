@@ -64,7 +64,7 @@ put(fx, snore(1.4, .3), T['naps4'] - .2, 1, .3)
 put(fx, whoosh(.25, .5), T['ms0'], 1, 0); put(fx, ping(.35), T['ms1'] - .05, 1, 0)                     # eyes shut, snap open
 for k in range(8): put(fx, thud(.35), T['skip'] + k * (T['protein'] + .2 - T['skip']) / 8, 1, rng.uniform(-.4, .4))   # bags land
 put(fx, growl(1.1, .55), T['stomach'] - .1, 1, 0); put(fx, bubbles(1.0, .25), T['k400'] - .5, 1, .2)
-put(fx, siren(1.6, .45), T['alarm'] - .1, 1, .3); put(fx, stomp(.35), T['toast'] - .05, 1, -.2); put(fx, sadfall(.35), T['tragedy'], 1, 0)
+put(fx, siren(1.6, .45), T['alarm'] - .1, 1, .3); put(fx, stomp(.35), T['toast'] + .15, 1, -.2); put(fx, sadfall(.35), T['tragedy'], 1, 0)
 put(fx, cough(.4), T['sick'] - .1, 1, 0); put(fx, cough(.3), T['sick'] + .25, 1, 0)
 for k in range(4): put(fx, popf(.3, 500 + k * 80), T['four'] + k * .25, 1, -.5)
 put(fx, rumble(2.0, .3), T['seeing'] - .3, 1, 0); put(fx, whirr(1.6, .25), T['seeing'], 1, -.3)

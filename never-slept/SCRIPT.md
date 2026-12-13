@@ -1,4 +1,4 @@
-# What If You Never Slept? — script (as built, 95.6 s)
+# What If You Never Slept? — script (as built, 98.5 s)
 
 **Format:** the Moon-breakup format (the channel's best performer, per Sangam on 2026-11-28), moved inside the body:
 - the same narrator: Kokoro-82M **bm_george** (en-gb), per-line speed 1.0–1.08 (`voice_kokoro.py`);
@@ -14,7 +14,7 @@
 | 4 | So your brain starts sneaking secret naps. Microsleeps, a few seconds long. And you don't even notice. | The brain nods off in a nightcap; on "Microsleeps" the whole screen blinks shut for a moment; you: "did I miss something?" | show → reward (gag) |
 | 5 | Normally, your brain takes out the trash while you sleep. Skip one night, and a waste protein linked to Alzheimer's rises about five percent. | The brain sweeps up at night, then trash bags pile up around it; **+5% brain waste protein after 1 sleepless night (beta-amyloid, linked to Alzheimer's)** | show → reward |
 | 6 | Your stomach joins the protest. Hunger hormone up. I'm full hormone down. Tired people eat almost four hundred extra calories a day. | The stomach yells FEED ME; two gauges (hunger up, I'm full down); food flies in; **+385 calories a day** | show → reward |
-| 7 | Day two. Your brain's alarm centre gets sixty percent more reactive. Dropped your toast? Absolute tragedy. | **DAY 2**; the alarm centre's siren spins; **60% more reactive**; you drop toast butter-side down and sob "NOOOO my toast" | reward + joke |
+| 7 | Day two. Your brain's panic button gets sixty percent more sensitive. So tiny things feel huge. You drop your toast, and it feels like the end of the world. | **DAY 2**; the panic button (a little almond with a siren) starts flashing; **60% more sensitive**; you drop toast butter-side down and sob "NOOOO my toast" | reward + joke |
 | 8 | Your immune cells call in sick too. People sleeping under six hours are about four times likelier to catch a cold. | An immune cell with a thermometer and scarf leaves through a door (OUT SICK); viruses stroll in; **under 6 h of sleep ≈ 4× more colds** | joke → reward |
 | 9 | Day three. You start seeing things that aren't there. Nearly every study of extreme sleep loss reports it. | **DAY 3**; the bedroom walls breathe, the clock melts, a shadow figure appears; **hallucinations in nearly every study of extreme sleep loss** | show → reward |
 | 10 | The record? Randy Gardner, aged seventeen, stayed awake for eleven days. Asked to count back from a hundred by sevens, he stopped at sixty-five. He forgot what he was doing. | **DAY 11**; card **Randy Gardner, 17 / 1964 · 11 days awake**, calendar counts up; 100, 93, 86, 79, 72, 65… ?; "wait… what was I doing?" | how we know + joke |
@@ -22,7 +22,7 @@
 | 12 | So sleep isn't lazy. It's your body's night shift. Cleaning up, fixing things, and saving your memories. | You asleep; the brain sweeps, the immune cell fixes with a wrench, memories go into a MEMORIES cabinet; **your body's NIGHT SHIFT** | real science |
 | 13 | Now, be honest. How many hours did you sleep last night? | **How many hours did YOU sleep?** 4 / 6 / 8+; "tell me in the comments ↓" | question ending |
 
-**Length:** about 240 words, 86.6 s of speech, 95.6 s with gaps (lines 0.28 s apart, a little longer around the punchlines). "Hour" is heard correctly; whisper wrote it "Our", fixed in `voices/words.json` along with "centre", "record?", "toast?", "60%" and "sevens".
+**Length:** about 250 words, 89.5 s of speech, 98.5 s with gaps (lines 0.28 s apart, a little longer around the punchlines). "Hour" is heard correctly; whisper wrote it "Our", fixed in `voices/words.json` along with "record?", "60%" and "sevens".
 
 ## Fact table
 
@@ -35,7 +35,7 @@
 | One sleepless night raises a waste protein linked to Alzheimer's by ~5% | Shokri-Kojori et al. 2018, *PNAS* 115:4483 (NIH): after ~31 h awake, beta-amyloid rose about 5% in the hippocampus and thalamus of 20 healthy adults | "about"; small study, on screen as "+5% … after 1 sleepless night" |
 | Hunger hormone up, "I'm full" hormone down | Spiegel et al. 2004, *Ann Intern Med* 141:846: two nights of 4 h sleep raised ghrelin ~28% and lowered leptin ~18% | — |
 | Tired people eat almost 400 extra calories a day | Al Khatib et al. 2017, *Eur J Clin Nutr* 71:614 (meta-analysis, 11 studies, 172 people): partial sleep deprivation → +385 kcal/day | "almost four hundred"; screen shows 385 |
-| Day two: the alarm centre is 60% more reactive | Yoo, Gujar, Hu, Jolesz & Walker 2007, *Current Biology* 17:R877: after ~35 h awake the amygdala reacted over 60% more to negative images (UC Berkeley release) | "alarm centre" = amygdala |
+| Day two: the brain's panic button is 60% more sensitive | Yoo, Gujar, Hu, Jolesz & Walker 2007, *Current Biology* 17:R877: after ~35 h awake the amygdala reacted over 60% more to negative images (UC Berkeley release) | "panic button" = the amygdala, the brain's threat and emotion centre; plain words at Sangam's request (2026-12-13) |
 | Under 6 h sleep → ~4× likelier to catch a cold | Prather et al. 2015, *Sleep* 38:1353: people sleeping <6 h (actigraphy) were 4.2× likelier to develop a cold after exposure to the virus than those sleeping >7 h | "about four times"; this is short sleep, not none, so the line says "people sleeping under six hours" |
 | Day three: seeing things; nearly every study reports it | Waters et al. 2018, *Front Psychiatry* 9:303 (systematic review, 21 studies, 760 people): nearly all studies reported perceptual changes (visual in 90%); hallucinations by day three | "nearly every study of extreme sleep loss" |
 | Randy Gardner, 17, stayed awake 11 days (record attempt Dec 1963 – Jan 1964) | NPR, *Lessons from sleeplessness: the 60th anniversary of Randy Gardner's world record* (2024); Wikipedia: 264.4 h | screen says 1964, when it ended |
