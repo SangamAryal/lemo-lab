@@ -1,0 +1,75 @@
+[
+ {
+  "id": "v01",
+  "text": "What if you never slept again? No naps, no bedtime, ever. Your body would start filing complaints, one organ at a time.",
+  "speed": 1.04
+ },
+ {
+  "id": "v02",
+  "text": "Hour seventeen. Your brain already works about as well as if you'd had a couple of drinks.",
+  "sub": "Hour 17. Your brain already works about as well as if you'd had a couple of drinks.",
+  "speed": 1.06
+ },
+ {
+  "id": "v03",
+  "text": "Hour twenty-four? Now it's like being legally drunk.",
+  "sub": "Hour 24? Now it's like being legally drunk.",
+  "speed": 1.04
+ },
+ {
+  "id": "v04",
+  "text": "So your brain starts sneaking secret naps. Microsleeps, a few seconds long. And you don't even notice.",
+  "speed": 1.06
+ },
+ {
+  "id": "v05",
+  "text": "Normally, your brain takes out the trash while you sleep. Skip one night, and a waste protein linked to Alzheimer's rises about five percent.",
+  "sub": "Normally, your brain takes out the trash while you sleep. Skip one night, and a waste protein linked to Alzheimer's rises about 5%.",
+  "speed": 1.08
+ },
+ {
+  "id": "v06",
+  "text": "Your stomach joins the protest. Hunger hormone up. I'm full hormone down. Tired people eat almost four hundred extra calories a day.",
+  "sub": "Your stomach joins the protest. Hunger hormone up. I'm-full hormone down. Tired people eat almost 400 extra calories a day.",
+  "speed": 1.08
+ },
+ {
+  "id": "v07",
+  "text": "Day two. Your brain's alarm center gets sixty percent more reactive. Dropped your toast? Absolute tragedy.",
+  "sub": "Day 2. Your brain's alarm centre gets 60% more reactive. Dropped your toast? Absolute tragedy.",
+  "speed": 1.06
+ },
+ {
+  "id": "v08",
+  "text": "Your immune cells call in sick too. People sleeping under six hours are about four times likelier to catch a cold.",
+  "sub": "Your immune cells call in sick too. People sleeping under 6 hours are about 4 times likelier to catch a cold.",
+  "speed": 1.08
+ },
+ {
+  "id": "v09",
+  "text": "Day three. You start seeing things that aren't there. Nearly every study of extreme sleep loss reports it.",
+  "sub": "Day 3. You start seeing things that aren't there. Nearly every study of extreme sleep loss reports it.",
+  "speed": 1.04
+ },
+ {
+  "id": "v10",
+  "text": "The record? Randy Gardner, age seventeen, stayed awake for eleven days. Asked to count back from a hundred by sevens, he stopped at sixty-five. He forgot what he was doing.",
+  "sub": "The record? Randy Gardner, aged 17, stayed awake for 11 days. Asked to count back from 100 by sevens, he stopped at 65. He forgot what he was doing.",
+  "speed": 1.08
+ },
+ {
+  "id": "v11",
+  "text": "And he got off lucky. In lab experiments, rats kept awake nonstop were dead within weeks.",
+  "speed": 1.04
+ },
+ {
+  "id": "v12",
+  "text": "So sleep isn't lazy. It's your body's night shift. Cleaning up, fixing things, and saving your memories.",
+  "speed": 1.04
+ },
+ {
+  "id": "v13",
+  "text": "Now, be honest. How many hours did you sleep last night?",
+  "speed": 1.0
+ }
+]
